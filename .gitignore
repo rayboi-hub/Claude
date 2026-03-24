@@ -1,0 +1,5 @@
+oracle/__pycache__/
+oracle/data/
+*.pyc
+*.pyo
+__pycache__/
